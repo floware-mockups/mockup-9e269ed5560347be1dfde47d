@@ -1,0 +1,276 @@
+{
+  "title": "Prenotazione sale riunioni",
+  "description": "Gestione settimanale delle disponibilità, delle richieste e delle assegnazioni delle sale dell’ufficio comunale.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "agenda-settimanale",
+      "title": "Agenda settimanale",
+      "description": "Panoramica delle prenotazioni e delle disponibilità per la settimana corrente.",
+      "metrics": [
+        {
+          "label": "Prenotazioni confermate",
+          "value": "8"
+        },
+        {
+          "label": "In attesa",
+          "value": "2"
+        },
+        {
+          "label": "Sale disponibili",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "09:00",
+          "Lumo",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "12/05/2025",
+          "11:00",
+          "Vela",
+          "Servizi Rugiada",
+          "Confermata"
+        ],
+        [
+          "13/05/2025",
+          "10:00",
+          "Nubi",
+          "Sportello Brina",
+          "In attesa"
+        ],
+        [
+          "13/05/2025",
+          "14:00",
+          "Lumo",
+          "Archivio Seta",
+          "Confermata"
+        ],
+        [
+          "14/05/2025",
+          "09:30",
+          "Vela",
+          "Ufficio Loto",
+          "Confermata"
+        ],
+        [
+          "15/05/2025",
+          "11:00",
+          "Nubi",
+          "Servizi Rugiada",
+          "Confermata"
+        ],
+        [
+          "16/05/2025",
+          "10:00",
+          "Lumo",
+          "Sportello Brina",
+          "In attesa"
+        ],
+        [
+          "16/05/2025",
+          "14:30",
+          "Vela",
+          "Archivio Seta",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ]
+    },
+    {
+      "id": "richieste-prenotazione",
+      "title": "Richieste di prenotazione",
+      "description": "Elenco delle richieste ricevute, con priorità e stato di assegnazione.",
+      "metrics": [
+        {
+          "label": "Da valutare",
+          "value": "2"
+        },
+        {
+          "label": "Approvate",
+          "value": "4"
+        },
+        {
+          "label": "Non disponibili",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "09:00",
+          "Lumo",
+          "Ufficio Nubi",
+          "Approvata"
+        ],
+        [
+          "13/05/2025",
+          "10:00",
+          "Nubi",
+          "Sportello Brina",
+          "Da valutare"
+        ],
+        [
+          "14/05/2025",
+          "09:30",
+          "Vela",
+          "Ufficio Loto",
+          "Approvata"
+        ],
+        [
+          "14/05/2025",
+          "13:00",
+          "Lumo",
+          "Archivio Seta",
+          "Non disponibile"
+        ],
+        [
+          "15/05/2025",
+          "11:00",
+          "Nubi",
+          "Servizi Rugiada",
+          "Approvata"
+        ],
+        [
+          "16/05/2025",
+          "10:00",
+          "Lumo",
+          "Sportello Brina",
+          "Da valutare"
+        ],
+        [
+          "19/05/2025",
+          "09:00",
+          "Vela",
+          "Ufficio Loto",
+          "Approvata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ]
+    },
+    {
+      "id": "disponibilita-sale",
+      "title": "Disponibilità delle sale",
+      "description": "Verifica capienza, dotazioni e fasce libere per ogni sala.",
+      "metrics": [
+        {
+          "label": "Sale attive",
+          "value": "3"
+        },
+        {
+          "label": "Fasce libere oggi",
+          "value": "5"
+        },
+        {
+          "label": "Richieste in attesa",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Sala",
+        "Data",
+        "Ora",
+        "Capienza",
+        "Dotazioni",
+        "Disponibilità"
+      ],
+      "rows": [
+        [
+          "Lumo",
+          "12/05/2025",
+          "09:00",
+          "12",
+          "Schermo",
+          "Occupata"
+        ],
+        [
+          "Lumo",
+          "12/05/2025",
+          "14:00",
+          "12",
+          "Schermo",
+          "Libera"
+        ],
+        [
+          "Vela",
+          "12/05/2025",
+          "11:00",
+          "8",
+          "Lavagna",
+          "Occupata"
+        ],
+        [
+          "Vela",
+          "13/05/2025",
+          "09:00",
+          "8",
+          "Lavagna",
+          "Libera"
+        ],
+        [
+          "Nubi",
+          "13/05/2025",
+          "10:00",
+          "16",
+          "Schermo, lavagna",
+          "In verifica"
+        ],
+        [
+          "Nubi",
+          "14/05/2025",
+          "11:00",
+          "16",
+          "Schermo, lavagna",
+          "Libera"
+        ],
+        [
+          "Lumo",
+          "15/05/2025",
+          "10:00",
+          "12",
+          "Schermo",
+          "Libera"
+        ]
+      ],
+      "form": [
+        "Sala",
+        "Data",
+        "Ora",
+        "Capienza",
+        "Dotazioni",
+        "Disponibilità"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
